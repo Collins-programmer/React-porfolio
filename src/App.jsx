@@ -28,18 +28,18 @@ function App() {
   return (
     <div className="container">
       <header>
-        <h1>✨ Creative Showcase</h1>
+        <h1> Creative Showcase</h1>
         <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
       </header>
 
       <div className="form-wrapper">
-        <h2>➕ Add New Project</h2>
+        <h2> Add New Project</h2>
         <ProjectForm onAddProject={addProject} />
       </div>
 
       <div className="projects-section">
         <div className="projects-header">
-          <h2>📁 My Projects</h2>
+          <h2> My Projects</h2>
           <span className="project-count">
             {filteredProjects.length} {filteredProjects.length === 1 ? 'Project' : 'Projects'}
           </span>
